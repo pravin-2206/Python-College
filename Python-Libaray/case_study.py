@@ -27,3 +27,18 @@ print(stud_avg)
 
 fails=(marks<40).sum(axis=1)
 print(fails)
+
+# student need to supports
+
+sup=students[stud_avg<50]
+print(sup)
+
+# highest marks
+
+high=marks.max(axis=0)
+print(high)
+
+# lowest marks
+
+low=marks.min(axis=0)
+print(low)
