@@ -42,3 +42,14 @@ print(high)
 
 low=marks.min(axis=0)
 print(low)
+
+# print total marks 
+total_marks=marks.sum(axis=1)
+print("Total marks :",total_marks)
+
+for i in range(len(students)):
+        print(students[i],total_marks[i])
+
+
+marks=students[stud_avg<75]
+print(marks)
