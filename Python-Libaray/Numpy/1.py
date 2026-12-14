@@ -13,3 +13,17 @@ print(type(list_arr))
 
 arr=np.array([10,20,30,40,50])
 print(arr)
+
+print("\n2D array\n")
+arr=np.array([[19,20,30,20,10],[10,30,45,25,49]]) # 2D array
+print(arr)
+
+print("\nConvert list to 2D array")
+
+list1=[45,58,96,78]
+list2=[12,56,98,74]
+
+print(list1,list2)
+
+arr2=np.array([list1,list2])
+print(arr2)
