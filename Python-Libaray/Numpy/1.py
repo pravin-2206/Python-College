@@ -27,3 +27,16 @@ print(list1,list2)
 
 arr2=np.array([list1,list2])
 print(arr2)
+
+
+print("\nConvert list to 3D array")
+
+list1=[45,58,96,78]
+list2=[12,56,98,74]
+list3=[22,56,48,794]
+
+print(list1,list2,list3)
+
+print()
+arr3=np.array([list1,list2,list3])
+print(arr3)
