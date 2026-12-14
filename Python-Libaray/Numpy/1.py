@@ -40,3 +40,6 @@ print(list1,list2,list3)
 print()
 arr3=np.array([list1,list2,list3])
 print(arr3)
+
+print(arr3.ndim) # find how many diamensional array
+print(arr2.ndim)
