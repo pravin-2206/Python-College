@@ -23,34 +23,52 @@ print("Subject wisw average",sub_avg)
 print("Student wise average",std_avg)
 
 
-plt.plot(
-        subjects,
-        sub_avg,
-        color="blue",
-        marker=".",
-        linestyle="-",
-        linewidth=2,
-        markersize=8
-)
-plt.title("Subject wise average")
-plt.xlabel("Subject")
-plt.ylabel("Average marks")
+# plt.plot(
+#         subjects,
+#         sub_avg,
+#         color="blue",
+#         marker=".",
+#         linestyle="-",
+#         linewidth=2,
+#         markersize=8
+# )
+# plt.title("Subject wise average")
+# plt.xlabel("Subject")
+# plt.ylabel("Average marks")
 
-plt.ylim(0,100)
-plt.grid(True)
-plt.show()
+# plt.ylim(0,100)
+# plt.grid(True)
+# plt.show()
 
 
 # bar chart -- student wise average
 
-plt.bar(
-        students,
-        std_avg,
-        color=["blue","red","green","purple"]
-)
-plt.title("Student wise Average")
-plt.xlabel("students")
-plt.ylabel("Average Marks")
+# plt.bar(
+#         students,
+#         std_avg,
+#         color=["blue","red","green","purple"]
+# )
+# plt.title("Student wise Average")
+# plt.xlabel("students")
+# plt.ylabel("Average Marks")
+# plt.ylim(0,100)
+# plt.grid(axis="y")
+# plt.show()
+
+# Multiple line plots
+
+plt.plot(subjects, marks[0], marker="o", label="Pravin")
+plt.plot(subjects, marks[1], marker="s", label="Harsh")
+plt.plot(subjects, marks[2], marker="d", label="Om")
+plt.plot(subjects, marks[3], marker="^", label="Swaraj")
+
+plt.title("Subject wise Performance")
+plt.xlabel("Subjects")
+plt.ylabel("Marks")
+
+plt.legend()
+
+plt.grid(True)
+
 plt.ylim(0,100)
-plt.grid(axis="y")
 plt.show()
