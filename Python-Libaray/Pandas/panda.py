@@ -21,3 +21,22 @@ std_avg=marks.mean(axis=1) # calculate student wise average
 
 print("Subject wisw average",sub_avg)
 print("Student wise average",std_avg)
+
+
+plt.plot(
+        subjects,
+        sub_avg,
+        color="blue",
+        marker=".",
+        linestyle="-",
+        linewidth=2,
+        markersize=8
+)
+plt.title("Subject wise average")
+plt.xlabel("Subject")
+plt.ylabel("Average marks")
+
+plt.ylim(0,100)
+plt.grid(True)
+plt.show()
+
