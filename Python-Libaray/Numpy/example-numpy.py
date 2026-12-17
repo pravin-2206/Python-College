@@ -25,3 +25,58 @@ print("\n",three_dim)
 
 print(two_dim.ndim)
 print(three_dim.ndim)
+
+
+arr_1d=np.array([100,90,80,70])
+print("1 D array:",arr_1d)
+
+arr_2d=np.array(
+        [
+                [10,290,390],
+                [45,89,85]
+        ]
+)
+
+print("2 D array:",arr_2d)
+
+py_list=[2,1,3]
+print("Multiple by 2:",py_list*2)
+
+np_arr=np.array([10,20,30])  # element wise multiplication
+print("Multiplication of array:",np_arr*2) 
+
+# numpy array attributes
+
+arr1=np.array([
+        [10,20,23],
+        [52,45,85]
+])
+print(arr1)
+
+print("Shape of arr",arr1.shape) # display the column and row 
+print("Size of arr:",arr1.size) # total element of array
+print("Dimensional of arra",arr1.ndim) # dimensional of array like 1D or 2D 
+print("Data type of array:",arr1.dtype) # data type of array
+
+
+# create 2 array- 1D and 2D find its attributes
+
+arr_1d=np.array([45,10,38,68,14])
+
+arr_2d=np.array([
+        [10,20,39,00,89],
+        [90,39,40,30,29]
+])
+
+print(arr_1d)
+print(arr_2d)
+
+print(arr_1d.ndim)
+print(arr_1d.size)
+print(arr_1d.dtype)
+print(arr_1d.shape)
+
+print(arr_2d.size)
+print(arr_2d.ndim)
+print(arr_2d.dtype)
+print(arr_2d.shape)
