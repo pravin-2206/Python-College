@@ -22,3 +22,8 @@ total_crashes = np.array(df['total'])
 
 print("Total Crashes:")
 print(total_crashes)
+
+alcohol_series = pd.Series(df['alcohol'])
+
+print("Alcohol-related crashes:")
+print(alcohol_series)
