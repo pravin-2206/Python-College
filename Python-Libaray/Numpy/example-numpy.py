@@ -80,3 +80,23 @@ print(arr_2d.size)
 print(arr_2d.ndim)
 print(arr_2d.dtype)
 print(arr_2d.shape)
+
+
+# array initialization methods
+
+# zeros array
+zero_arry=np.zeros((2,3))
+print(zero_arry)
+
+zero_arr=np.zeros((1,3))
+print("\n",zero_arr)
+
+# ones array
+
+one_arr=np.ones((2,3))
+print("\n",one_arr) 
+
+# full array
+
+full_arr=np.full((2,3),10) # pass two parameters one is shape and values 
+print("\n",full_arr)
