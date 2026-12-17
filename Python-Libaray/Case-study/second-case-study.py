@@ -27,3 +27,16 @@ alcohol_series = pd.Series(df['alcohol'])
 
 print("Alcohol-related crashes:")
 print(alcohol_series)
+
+# Check missing values
+print("Missing values:")
+print(df.isnull().sum())
+
+# Fill missing values with mean
+df['not_distracted'] = df['not_distracted'].fillna(
+    df['not_distracted'].mean()
+)
+
+# Check missing values again
+print("\nAfter filling missing values:")
+print(df['not_distracted'].isnull().sum())
