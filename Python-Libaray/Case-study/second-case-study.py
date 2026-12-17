@@ -40,3 +40,14 @@ df['not_distracted'] = df['not_distracted'].fillna(
 # Check missing values again
 print("\nAfter filling missing values:")
 print(df['not_distracted'].isnull().sum())
+
+# Calculate median
+median_speeding = df['speeding'].median()
+
+# Select rows greater than median
+high_speeding = df[df['speeding'] > median_speeding]
+
+print("Median Speeding:", median_speeding)
+
+print("\nRows where speeding is greater than median:")
+print(high_speeding)
