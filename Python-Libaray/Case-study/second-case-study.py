@@ -18,3 +18,7 @@ df = sns.load_dataset('car_crashes')
 # Display first 5 rows
 df.head()
 
+total_crashes = np.array(df['total'])
+
+print("Total Crashes:")
+print(total_crashes)
