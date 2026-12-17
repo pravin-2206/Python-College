@@ -100,3 +100,35 @@ print("\n",one_arr)
 
 full_arr=np.full((2,3),10) # pass two parameters one is shape and values 
 print("\n",full_arr)
+
+
+# identity matrics (diagonal elements are 1 and other elements are 0 it is 3 by 3 matrix)
+
+identity_matrix=np.eye(3)
+print("\n",identity_matrix)
+
+# empty array
+
+emp_arr_1d=np.empty((4))
+print("\n",emp_arr_1d) # display 4 empty values
+
+emp_arr_2d=np.empty((2,3))
+print("\n",emp_arr_2d)
+
+# eventy space array
+
+print(np.arange(1,20,2)) # arrange is used to print the values like start end and steps 
+
+# specific number of eqally spaced values between a range
+
+print(np.linspace(1,10,4))
+
+# random values array -- by defaults it gives float values
+
+rand_arr=np.random.rand(2,3) # pass the shape of array
+print("\n",rand_arr)
+
+# find only integer array then 
+
+arr_randint=np.random.randint(1,10,(4,4)) # pass to values one is start and end values and another is shapes
+print(arr_randint)
