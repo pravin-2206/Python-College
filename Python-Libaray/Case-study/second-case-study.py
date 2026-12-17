@@ -51,3 +51,13 @@ print("Median Speeding:", median_speeding)
 
 print("\nRows where speeding is greater than median:")
 print(high_speeding)
+
+plt.figure(figsize=(8, 5))
+
+plt.scatter(df['alcohol'], df['speeding'])
+
+plt.xlabel('Alcohol')
+plt.ylabel('Speeding')
+plt.title('Alcohol vs Speeding')
+
+plt.show()
