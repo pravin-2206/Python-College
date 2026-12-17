@@ -15,3 +15,10 @@ import matplotlib.pyplot as plt
 #load the tips datasets
 tips = sns.load_dataset('tips')
 print(tips.head())
+
+#2 Detect missing values in tip and total_bill
+missing_total_bill = tips["total_bill"].isna()
+missing_tip = tips["tip"].isna()
+
+print("Missing total_bill:", missing_total_bill.sum())
+print("Missing tip:", missing_tip.sum())
