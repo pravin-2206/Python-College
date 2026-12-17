@@ -132,3 +132,44 @@ print("\n",rand_arr)
 
 arr_randint=np.random.randint(1,10,(4,4)) # pass to values one is start and end values and another is shapes
 print(arr_randint)
+
+# array indexing and slicing
+
+arr=np.array([20,30,99,48,39])
+print(arr)
+
+print("Find Index of 1 elements in array:",arr[1])
+print("Find Index of 0 elements in array:",arr[0])
+print("Find Index of 4 elements in array:",arr[4])
+print("Find Index of last elements in array:",arr[-1])
+print("Find Index of first elements in array:",arr[-4])
+
+
+# array slicing  [start:stop:step]
+
+arr=np.array([20,30,99,48,39])
+print(arr)
+
+print("Find first 3 elements:",arr[0:3])
+print("Find last 3 elements:",arr[2:])
+print("Find last 3 elements:",arr[-3:])
+print("Find middle values:",arr[1:4:])
+
+print("find jump by 2 :",arr[0:-1:2])
+print("find jump by 1 :",arr[0:4:1])
+print("find jump by 3 :",arr[0:4:3])
+
+
+# 2D array indexing and slicing 
+
+arr2D=np.array([
+        [1,2,3],
+        [4,5,6]
+])
+print(arr2D)
+
+print("find first row first index of 2D array :",arr2D[0][0])
+print("find first row third index of 2D array :",arr2D[0][2])
+print("find first column second index of 2D array :",arr2D[1][0])
+print("find second column last index of 2D array :",arr2D[1][1])
+print("find first row last index of 2D array :",arr2D[0][2])
