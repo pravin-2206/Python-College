@@ -173,3 +173,51 @@ print("find first row third index of 2D array :",arr2D[0][2])
 print("find first column second index of 2D array :",arr2D[1][0])
 print("find second column last index of 2D array :",arr2D[1][1])
 print("find first row last index of 2D array :",arr2D[0][2])
+
+print(arr2D[1])
+print(arr2D[1:]) # display 2D array 1 row
+
+print(arr2D[0:,1]) # before comma goess to row after that column
+
+# 3D array 
+
+arr3D=np.array([
+        [1,2,3],
+        [4,5,6],
+        [7,8,9]
+])
+print("\n",arr3D)
+
+# indexing 
+print(arr3D[2][2]) # output 9
+print(arr3D[1][1]) # output  5
+print(arr3D[0][2]) # output 3
+print(arr3D[2][0]) # output 7
+print(arr3D[0][0]) # output 1
+
+
+# slicing
+
+print(arr3D[1:]) # display 2 rows 
+print(arr3D[0:]) # display all rows 
+print(arr3D[1:,1]) # display 5 and 8 column 
+print(arr3D[:,0]) # display first column 
+
+# array reshaping and flattening
+
+arr=np.array([1,2,3,4,5])
+print(arr)
+
+reshape=arr.reshape(5,1)
+print(reshape)
+# reshape1=arr.reshape((5,1))
+# print(reshape1)
+
+arr=np.array([1,2,3,4,5,6])
+print(arr)
+
+reshape2=arr.reshape(3,2)
+print(reshape2)
+
+
+print(reshape.flatten()) # flatten is used to convert 2D or multiple array into 1D array
