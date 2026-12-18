@@ -246,3 +246,23 @@ vsplit=np.vsplit(c,2) # vertical split
 
 for s in vsplit:
         print(s)
+        
+        
+# mathematical operation on array
+
+a=np.array([10,52,85,95])
+print(a)
+
+print(a*2) # multiplication
+
+print(a+2) # addition 
+print(a//2) # div
+print(a%2) # mod
+for i in a:
+        print(i*2)
+
+b=np.array([12,30,20,10])
+print(np.square(b)) # square
+print(np.sqrt(b)) #  square root
+
+print(np.sin(b)) # sin 
