@@ -266,3 +266,18 @@ print(np.square(b)) # square
 print(np.sqrt(b)) #  square root
 
 print(np.sin(b)) # sin 
+
+# Mathematical operation on multiple array
+
+a=np.array([
+        [1,2,3,4,5],[10,20,30,5,8]
+        ])
+b=np.array([
+        [6,7,8,9,8],[25,56,80,88,9]
+        ])
+
+print(np.add(a,b))
+print(np.subtract(b,a))
+print(np.multiply(a,b))
+
+print(np.dot(a,b.T)) # T is transpose the elements in column
