@@ -281,3 +281,27 @@ print(np.subtract(b,a))
 print(np.multiply(a,b))
 
 print(np.dot(a,b.T)) # T is transpose the elements in column
+
+
+# statistical function 
+
+a=np.array([
+        [1,5,7,8],
+        [7,8,9,41]
+        ])
+
+print(np.sum(a))
+print(np.mean(a))
+print(np.median(a))
+print(np.min(a))
+print(np.max(a))
+print(np.std(a))
+
+# comparison
+
+n=np.array([10,20,30,2])
+n2=np.array([11,20,8,9])
+
+print(n==n2) # comparison each elements
+
+print(np.array_equal(n,n2)) # comparing complate array
