@@ -221,3 +221,28 @@ print(reshape2)
 
 
 print(reshape.flatten()) # flatten is used to convert 2D or multiple array into 1D array
+
+
+# Array Stacking and splitting
+
+a=np.array([1,2,3])
+b=np.array([4,5,6])
+
+print(np.vstack((a,b)))  # vertical stacking - raw wise
+print(np.hstack((a,b)))  # horizontal stacking - column wise 
+
+
+c=np.array([[1,2,3],[5,6,7]])
+print(np.hsplit(c,3))
+# another way to split
+split=np.hsplit(c,3) # horizontal split
+
+for s in split:
+        print(s)
+        
+# vertical split
+
+vsplit=np.vsplit(c,2) # vertical split
+
+for s in vsplit:
+        print(s)
