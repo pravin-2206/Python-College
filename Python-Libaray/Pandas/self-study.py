@@ -20,3 +20,18 @@ df=pd.DataFrame(data)
 print(df)
 
 print(type(df))
+
+# basic dataframe understanding
+value=df.head(2) # display first 2 rows
+
+print(value)
+
+values=df.tail(1) # display last rows
+print(values)
+
+#find columns in frame
+col=df.columns
+print(col)
+# find shape of frame 
+shap=df.shape
+print(shap)
