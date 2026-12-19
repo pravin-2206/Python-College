@@ -305,3 +305,20 @@ n2=np.array([11,20,8,9])
 print(n==n2) # comparison each elements
 
 print(np.array_equal(n,n2)) # comparing complate array
+
+
+# Brodcasting
+
+a=np.array([10,20,30,40])
+b=np.array([4])
+
+print(a+b)
+
+# pass none value in array
+
+arr=np.array([10,20,np.nan,12,45,np.nan,9])
+print(arr)
+
+# find none values in array
+
+print(np.isnan(arr))
