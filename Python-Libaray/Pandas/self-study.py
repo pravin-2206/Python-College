@@ -35,3 +35,12 @@ print(col)
 # find shape of frame 
 shap=df.shape
 print(shap)
+
+# how to change column name in datafraames
+
+df_chag=df.rename(columns={'Salary':'Monthly-salary'})
+print(df_chag)
+
+df.info()
+
+df.describe()
