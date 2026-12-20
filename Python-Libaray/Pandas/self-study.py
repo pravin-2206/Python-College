@@ -44,3 +44,13 @@ print(df_chag)
 df.info()
 
 df.describe()
+
+
+# save and data load from csv 
+
+df.to_csv('test_data.csv',index=False) # save dataframe into csv file
+
+load_df=pd.read_csv('test_data.csv')  # import dataframe (read dataframe)
+print(load_df)
+# load_df()
+
